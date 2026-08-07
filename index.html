@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EPIC: The Musical - Fan Page</title>
+    <!-- Vinculación al archivo CSS externo -->
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE BLOQUEO POR EDAD -->
+    <div id="block-screen">
+        <h1>ACCESO DENEGADO</h1>
+        <p>Debes tener 16 años o más para registrarte y visualizar esta página web.</p>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul class="nav-links">
+            <li><a href="#que-es">¿QUE ES EPIC?</a></li>
+            <li><a href="#personajes">PERSONAJES PRINCIPALES</a></li>
+            <li><a href="#canciones">CANCIONES POPULARES</a></li>
+            <li><a href="#actores">ACTORES DE VOZ</a></li>
+            <li><a href="#redes">REDES SOCIALES</a></li>
+            <li><a href="#registro">REGISTRO DE USUARIO</a></li>
+        </ul>
+    </nav>
+
+    <!-- CORRECCIÓN 2: HEADER CON EL LOGOTIPO EXACTO DE LA IMAGEN -->
+    <header class="main-header">
+        <div class="logo-container">
+            <img src="css/img/images-Photoroom.png" alt="EPIC: The Musical Logo" class="musical-logo-img">
+        </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- ¿QUÉ ES EPIC? -->
+        <section id="que-es">
+            <div class="content-box">
+                <h2>¿QUÉ ES EPIC?</h2>
+                <p>EPIC: The Musical es un musical auditivo escrito y producido por Jorge Rivera Herrans que nos cuenta
+                    de una forma más dinámica y teatral el relato de "La Odisea" de Homero, donde conocemos a Odiseo, el
+                    Rey de Ithaca, que va junto a su tripulación de 600 hombres a combatir la guerra de Troya, sin
+                    pensar que de regreso a casa se tendría que atener a las amenazas varios monstruos y el propio dios
+                    del mar ¡Poseidón! asique, si te gusta la mitología, las buenas voces, algo de romance y mucho drama
+                    ¡EPIC ES EL MUSICAL PARA TI!</p>
+            </div>
+        </section>
+
+        <!-- PERSONAJES PRINCIPALES (CARRUSEL) -->
+        <section id="personajes">
+            <h2>PERSONAJES PRINCIPALES</h2>
+            <div class="carousel-container">
+                <button class="carousel-btn prev-btn" onclick="moveCarousel(-1)">&#10094;</button>
+
+                <div class="carousel-viewport">
+                    <div class="carousel-track" id="carousel-track">
+                        <!-- Odiseo -->
+                        <div class="card">
+                            <img src="css/img/ODISEO.jpg" alt="Odiseo" class="card-img">
+                            <div class="card-info">
+                                <h3>Odiseo</h3>
+                                <p>Rey de Ithaca, capitán de su tripulación, varios fans del musical y el relato
+                                    original lo llaman "El hombre más fiel", porque durante y después de la guerra nunca
+                                    dejó de pensar en volver a casa con su esposa y su hijo.</p>
+                            </div>
+                        </div>
+
+                        <!-- Atenea -->
+                        <div class="card">
+                            <img src="css/img/ATHENA.jpg" alt="Atenea" class="card-img">
+                            <div class="card-info">
+                                <h3>Atenea</h3>
+                                <p>Diosa de la sabiduría, maestra de la guerra y mentora de Odiseo, fría y reacia a
+                                    mostrar sus emociones más fuertes frente a su aprendiz, con una mente calculadora
+                                    ante la toma de decisiones, cree en el pensar antes de actuar, ser una guerrero de
+                                    la mente, es el extremo radical ante la duda del rey de Ithaca.</p>
+                            </div>
+                        </div>
+
+                        <!-- Polites -->
+                        <div class="card">
+                            <img src="css/img/POLITES.jpg" alt="Polites" class="card-img">
+                            <div class="card-info">
+                                <h3>Polites</h3>
+                                <p>¡El más animado de la tripulación! amigo de Odiseo, Es el extremo más empático, vive
+                                    a su manera bajo el mantra de que "la vida es maravillosa si la recibes con los
+                                    brazos abiertos" y aunque su tiempo en el musical es muy corto, la huella que deja
+                                    en el Rey perdura hasta dejar salir al monstruo...</p>
+                            </div>
+                        </div>
+                        <!-- Euríloco -->
+                        <div class="card">
+                            <img src="css/img/EURILOCO.jpg" alt="Euríloco" class="card-img">
+                            <div class="card-info">
+                                <h3>Euríloco</h3>
+                                <p>El segundo al mando y cuñado de Odiseo, al principio lo podemos ver como alguien
+                                    sensato, pero a lo largo de la historia, podemos ver la dualidad y el cambio de
+                                    opinión de cada situation, cuando el está involucrado...</p>
+                            </div>
+                        </div>
+
+                        <!-- Poseidón -->
+                        <div class="card">
+                            <img src="css/img/POSEIDON.jpg" alt="Poseidón" class="card-img">
+                            <div class="card-info">
+                                <h3>Poseidón</h3>
+                                <p>El inigualable Dios del Océano, por haber dañado a su hijo, le declara la guerra al
+                                    Rey de Ithaca, volviendo el mar un peligro total y atrapándolo en una tormenta que
+                                    se llevó consigo a 558 de sus hombres.</p>
+                            </div>
+                        </div>
+
+                        <!-- Hermes -->
+                        <div class="card">
+                            <img src="css/img/HERMES.jpg" alt="Hermes" class="card-img">
+                            <div class="card-info">
+                                <h3>Hermes</h3>
+                                <p>El ingenioso y carismático dios mensajero del Olimpo. Hace su aparición estelar en la
+                                    saga de Circe para ofrecerle ayuda a Odiseo, entregándole la planta mágica "Moly" a
+                                    través de un ritmo sumamente enérgico y jazzero para salvar a sus hombres.</p>
+                            </div>
+                        </div>
+
+                        <!-- Telémaco -->
+                        <div class="card">
+                            <img src="css/img/TELEMACO.jpg" alt="Telémaco" class="card-img">
+                            <div class="card-info">
+                                <h3>Telémaco</h3>
+                                <p>El hijo de Ody, el principe de Ithaca y el segundo aprendiz de Atenea, sueña con
+                                    combatir variedad de monstruos para demostrar su valor como heredero al trono y así
+                                    poder proteger a su madre de sus pretendientes hambrientos de poder y del lugar de
+                                    su padre, honrrando los relatos que sabe de él.</p>
+                            </div>
+                        </div>
+
+                        <!-- Penélope -->
+                        <div class="card">
+                            <img src="css/img/PENELOPE.jpg" alt="Penélope" class="card-img">
+                            <div class="card-info">
+                                <h3>Penélope</h3>
+                                <p>La imperturbable reina de Ithaca, una guerrera espartana que ante la adversidad
+                                    mantiene su corazón fiel a su esposo y a su familia, negándose a que otro hombre sea
+                                    su rey, tejiendo y destejiendo un manto en honor a su suegro e imponiendo un reto
+                                    que sabe que es imposible de lograr, el reto de las 12 hachas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-btn next-btn" onclick="moveCarousel(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- CANCIONES POPULARES (REPRODUCTOR DIVIDIDO EN 2 COLUMNAS) -->
+        <section id="canciones">
+            <h2>CANCIONES POPULARES</h2>
+            <div class="player-split-container">
+
+                <!-- COLUMNA IZQUIERDA: LISTA DE CANCIONES -->
+                <div class="player-left-list">
+                    <div class="track-list">
+                        <div class="track-item playing" data-index="0" onclick="selectSong(0)">
+                            <div class="track-details">
+                                <h4>The horse and the infant</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Troy Saga</span>
+                        </div>
+                        <div class="track-item" data-index="1" onclick="selectSong(1)">
+                            <div class="track-details">
+                                <h4>Just a man</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Troy Saga</span>
+                        </div>
+                        <div class="track-item" data-index="2" onclick="selectSong(2)">
+                            <div class="track-details">
+                                <h4>Remember Them</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Cyclops Saga</span>
+                        </div>
+                        <div class="track-item" data-index="3" onclick="selectSong(3)">
+                            <div class="track-details">
+                                <h4>Ruthlessness</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Ocean Saga</span>
+                        </div>
+                        <div class="track-item" data-index="4" onclick="selectSong(4)">
+                            <div class="track-details">
+                                <h4>Wouldn't you like</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Circe Saga</span>
+                        </div>
+                        <div class="track-item" data-index="5" onclick="selectSong(5)">
+                            <div class="track-details">
+                                <h4>The Underworld</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Underworld Saga</span>
+                        </div>
+                        <div class="track-item" data-index="6" onclick="selectSong(6)">
+                            <div class="track-details">
+                                <h4>Scylla</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Thunder Saga</span>
+                        </div>
+                        <div class="track-item" data-index="7" onclick="selectSong(7)">
+                            <div class="track-details">
+                                <h4>God Games</h4>
+                                <p>Autor: Teagan Earley</p>
+                            </div>
+                            <span class="saga-tag">The Wisdom Saga</span>
+                        </div>
+                        <div class="track-item" data-index="8" onclick="selectSong(8)">
+                            <div class="track-details">
+                                <h4>Not sorry for loving you</h4>
+                                <p>Autor: Barbara Wangui</p>
+                            </div>
+                            <span class="saga-tag">The Vengeance Saga</span>
+                        </div>
+                        <div class="track-item" data-index="9" onclick="selectSong(9)">
+                            <div class="track-details">
+                                <h4>The Challenge</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Íthaca Saga</span>
+                        </div>
+                        <div class="track-item" data-index="10" onclick="selectSong(10)">
+                            <div class="track-details">
+                                <h4>Would you falling love with me again</h4>
+                                <p>Autor: Jorge Rivera Herrans</p>
+                            </div>
+                            <span class="saga-tag">The Íthaca Saga</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COLUMNA DERECHA: VENTANA DE REPRODUCTOR (Inspirado en reproductor de musica.jpg) -->
+                <div class="player-right-window">
+
+                    <div class="player-cover">
+                        <img id="display-cover" src="thetroysaga.jpg" alt="Portada de la Saga" class="cover-image">
+                    </div>
+
+                    <div class="player-display-info">
+                        <div class="meta-text">
+                            <h3 id="display-title">The horse and the infant</h3>
+                            <p id="display-saga">The Troy Saga</p>
+                        </div>
+
+                        <div class="progress-container">
+                            <span class="time-display" id="current-time">00:00</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progress-fill"></div>
+                                <div class="progress-dot" id="progress-dot"></div>
+                            </div>
+                            <span class="time-display" id="total-time">00:00</span>
+                        </div>
+
+                        <div class="playback-controls">
+                            <button class="control-btn" title="Bucle (Simulado)">🔁</button>
+                            <button class="control-btn" onclick="prevSong()" title="Anterior">⏮</button>
+                            <button class="control-btn play-main-btn" id="main-play-btn" onclick="togglePlayState()"
+                                title="Play / Pausa">⏸</button>
+                            <button class="control-btn" onclick="nextSong()" title="Siguiente">⏭</button>
+                            <button class="control-btn" title="Aleatorio (Simulado)">🔀</button>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN ACTORES (CORREGIDA) -->
+        <section id="actores">
+            <h2>ACTORES DE VOZ</h2>
+            <div class="accordion-container">
+                <div class="accordion-container">
+
+                    <!-- Actor 1 - Jorge Rivera Herrans (Odiseo) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Jorge Rivera Herrans
+                            <span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/JORGERIVERA.jpg" alt="Jorge Rivera Herrans"
+                                    class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Jorge Rivera Herrans</p>
+                                    <p><strong>Personaje que interpreta:</strong> Odiseo</p>
+                                    <p><strong>Otros roles:</strong> Creador principal, compositor y liricista de toda
+                                        la obra.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 2 - Teagan Earley (Atenea) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Teagan Earley
+                            <span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/TEAGANEARLEY.jpg" alt="Teagan Earley" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Teagan Earley</p>
+                                    <p><strong>Personaje que interpreta:</strong> Atenea</p>
+                                    <p><strong>Otros roles:</strong> Actriz de teatro musical, vocalista y compositora
+                                        invitada para God Games.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 3 - Steven Dookie (Polites) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Steven Dookie
+                            <span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/STEVENDOOKIE.jpg" alt="Steven Dookie" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Steven Dookie</p>
+                                    <p><strong>Personaje que interpreta:</strong> Polites</p>
+                                    <p><strong>Otros roles:</strong> Intérprete vocal recurrente en la comunidad de
+                                        teatro musical.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 4 - Armando Julián (Euríloco) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Armando Julián
+                            <span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/ARMANDOJULIAN.jpg" alt="Armando Julián" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Armando Julián</p>
+                                    <p><strong>Personaje que interpreta:</strong> Euríloco</p>
+                                    <p><strong>Otros roles:</strong> Cantante y actor de doblaje y performance teatral.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 5 - Luke Holt (Poseidón) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Luke Holt
+                            <span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/LUKEHOLT.jpg" alt="Luke Holt" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Luke Holt</p>
+                                    <p><strong>Personaje que interpreta:</strong> Poseidón</p>
+                                    <p><strong>Otros roles:</strong> Actor y vocalista especializado en rangos bajos
+                                        potentes y rock teatral.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 6 - Troy Doherty (Hermes) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Troy Doherty
+                            <span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/TROYDOHERTY.jpg" alt="Troy Doherty" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Troy Doherty</p>
+                                    <p><strong>Personaje que interpreta:</strong> Hermes</p>
+                                    <p><strong>Otros roles:</strong> Reconocido actor de televisión, cantante y
+                                        compositor norteamericano que da vida al hit "Wouldn't you like".</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 7 - Stewart Barnes (Telémaco) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)">Miguel
+                            Veloso<span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/MIGUELVELOSO.jpg" alt="Miguel Veloso" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Miguel Veloso</p>
+                                    <p><strong>Personaje que interpreta:</strong> Telémaco</p>
+                                    <p><strong>Otros roles:</strong> Músico y compositor filipino-canadiense de
+                                        indie-pop punk radicado en Toronto.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Actor 8 - Elenco Oficial de Grabación (Penélope) -->
+                    <div class="accordion-item">
+                        <button class="accordion-header" onclick="toggleAccordion(this)"> Anna
+                            Lea<span>+</span></button>
+                        <div class="accordion-content">
+                            <div class="accordion-inner">
+                                <img src="css/img/ANNALEA.jpg" alt="Anna Lea" class="actor-photo-circle">
+                                <div>
+                                    <p><strong>Nombre Completo:</strong> Anna Lea</p>
+                                    <p><strong>Personaje que interpreta:</strong> Penélope</p>
+                                    <p><strong>Otros roles:</strong> Se ha involucrado en la creación musical, ya sea
+                                        publicando sus canciones o prestando su voz a diversos proyectos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- REDES SOCIALES (CON CÓDIGOS QR REALES) -->
+        <section id="redes">
+            <h2>REDES SOCIALES</h2>
+            <div class="social-grid">
+
+                <!-- Instagram -->
+                <div class="social-card">
+                    <div class="social-icon">Instagram</div>
+                    <p>@jayherrans</p>
+                    <div class="qr-code-container">
+                        <img src="css/img/INSTAGRAMJORGE.jpg" alt="QR Instagram Jorge Rivera Herrans" class="qr-image">
+                    </div>
+                </div>
+
+                <!-- X (Twitter) -->
+                <div class="social-card">
+                    <div class="social-icon">X (Twitter)</div>
+                    <p>@JayHerrans</p>
+                    <div class="qr-code-container">
+                        <img src="css/img/TWITTERJORGE.jpg" alt="QR X Jorge Rivera Herrans" class="qr-image">
+                    </div>
+                </div>
+
+                <!-- YouTube -->
+                <div class="social-card">
+                    <div class="social-icon">YouTube</div>
+                    <p>Playlist Oficial</p>
+                    <div class="qr-code-container">
+                        <img src="css/img/PLAYLIST.jpg" alt="QR Playlist Oficial YouTube EPIC" class="qr-image">
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- REGISTRO DE USUARIO -->
+        <section id="registro">
+            <h2>REGISTRO DE USUARIO</h2>
+            <div class="form-container">
+                <form id="epicForm" onsubmit="validateForm(event)">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre">
+                            <div class="error-msg" id="err-nombre">Campo obligatorio</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="apellido">Apellido</label>
+                            <input type="text" id="apellido">
+                            <div class="error-msg" id="err-apellido">Campo obligatorio</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="username">Nombre de usuario</label>
+                            <input type="text" id="username">
+                            <div class="error-msg" id="err-username">Campo obligatorio</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="edad">Edad</label>
+                            <input type="text" id="edad">
+                            <div class="error-msg" id="err-edad">Campo obligatorio</div>
+                        </div>
+                    </div>
+
+                    <div class="terms-container">
+                        <input type="checkbox" id="terms-checkbox" class="square-checkbox">
+                        <label for="terms-checkbox">Aceptar términos y condiciones</label>
+                    </div>
+                    <div class="error-msg" id="err-terms" style="margin-bottom: 10px;">Debes aceptar los términos</div>
+                    <button type="submit" class="submit-btn">Registrarse</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 EPIC: The Musical | Diseño Multimedia</p>
+        </div>
+    </footer>
+    <!-- INTERACTIVIDAD (JAVASCRIPT) -->
+    <script>
+        /* ================= LÓGICA DEL REPRODUCTOR CON PORTADAS Y TIEMPOS REALES ================= */
+        const playlistData = [
+            { title: 'The horse and the infant', saga: 'The Troy Saga', archivo: 'css/video/Jorge Rivera-Herrans, Luke Holt, Cast of EPIC The Musical - The Horse and the Infant.mp3', portada: 'css/img/thetroysaga.jpg' },
+            { title: 'Just a man', saga: 'The Troy Saga', archivo: 'css/video/Just a Man [hNdvp9Qo8PA].mp3', portada: 'css/img/thetroysaga.jpg' },
+            { title: 'Remember Them', saga: 'The Cyclops Saga', archivo: 'css/video/Remember Them [NGxrhdgAg18].mp3', portada: 'css/img/thecyclopsaga.jpg' },
+            { title: 'Ruthlessness', saga: 'The Ocean Saga', archivo: 'css/video/Jorge Rivera-Herrans, Cast of EPIC The Musical, Steven Rodriguez - Ruthlessness.mp3', portada: 'css/img/theoceansaga.jpg' },
+            { title: 'Wouldn\'t you like', saga: 'The Circe Saga', archivo: 'css/video/Wouldnt_you_like.mp3', portada: 'css/img/thecircesaga.jpg' },
+            { title: 'The Underworld', saga: 'The Underworld Saga', archivo: 'css/video/The Underworld [cyqul8pKHko].mp3', portada: 'css/img/theunderworldsaga.jpg' },
+            { title: 'Scylla', saga: 'The Thunder Saga', archivo: 'css/video/Jorge Rivera-Herrans, KJ Burkhauser, Armando Julián, and Cast of EPIC The Musical - Scylla.mp3', portada: 'css/img/thethundersaga.jpg' },
+            { title: 'God Games', saga: 'The Wisdom Saga', archivo: 'css/video/Jorge Rivera-Herrans, Teagan Earley, Luke Holt, Brandon McInnis, Mike Rivera, Janani K. Jha, Earle Gresham Jr., POESY, and Cast of EPIC The Musical - God Games.mp3', portada: 'css/img/thewisdomsaga.jpg' },
+            { title: 'Not sorry for loving you', saga: 'The Vengeance Saga', archivo: 'css/video/Jorge Rivera-Herrans, Barbara Wangui, Cast of EPIC The Musical - Not Sorry for Loving You.mp3', portada: 'css/img/thevengeancesaga.jpg' },
+            { title: 'The Challenge', saga: 'The Íthaca Saga', archivo: 'css/video/The Challenge [Bb6ssHUxrNk].mp3', portada: 'css/img/theithacasaga.jpg' },
+            { title: 'Would you falling love with me again', saga: 'The Íthaca Saga', archivo: 'css/video/Jorge Rivera-Herrans Anna Lea - Would You Fall in Love with Me Again copy.mp3', portada: 'css/img/theithacasaga.jpg' }
+        ];
+
+        let currentTrackIndex = 0;
+        let audioObject = null;
+        let isPlaying = false;
+
+        loadSong(currentTrackIndex);
+
+        function loadSong(index) {
+            if (audioObject) {
+                audioObject.pause();
+                audioObject.removeEventListener('timeupdate', handleTimeUpdate);
+                audioObject.removeEventListener('ended', nextSong);
+                audioObject.removeEventListener('loadedmetadata', handleLoadedMetadata);
+            }
+
+            currentTrackIndex = index;
+            audioObject = new Audio(playlistData[index].archivo);
+
+            audioObject.addEventListener('timeupdate', handleTimeUpdate);
+            audioObject.addEventListener('ended', nextSong);
+            audioObject.addEventListener('loadedmetadata', handleLoadedMetadata);
+
+            document.querySelectorAll('.track-item').forEach(item => item.classList.remove('playing'));
+            const activeItem = document.querySelector(`.track-item[data-index="${index}"]`);
+            if (activeItem) activeItem.classList.add('playing');
+
+            document.getElementById('display-title').innerText = playlistData[index].title;
+            document.getElementById('display-saga').innerText = playlistData[index].saga;
+            document.getElementById('display-cover').src = playlistData[index].portada;
+
+            document.getElementById('current-time').innerText = "00:00";
+            document.getElementById('total-time').innerText = "--:--";
+            document.getElementById('progress-fill').style.width = "0%";
+            document.getElementById('progress-dot').style.left = "0%";
+        }
+
+        function handleLoadedMetadata() {
+            if (!audioObject || isNaN(audioObject.duration)) return;
+            let duration = audioObject.duration;
+            let mins = Math.floor(duration / 60);
+            let secs = Math.floor(duration % 60);
+            document.getElementById('total-time').innerText =
+                `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+        }
+
+        function selectSong(index) {
+            loadSong(index);
+            playAudio();
+        }
+
+        function playAudio() {
+            audioObject.play().then(() => {
+                isPlaying = true;
+                document.getElementById('main-play-btn').innerText = "⏸";
+            }).catch(error => {
+                console.log("Audio cargado. Esperando reproducción manual o archivos MP3 locales.", error);
+            });
+        }
+
+        function pauseAudio() {
+            audioObject.pause();
+            isPlaying = false;
+            document.getElementById('main-play-btn').innerText = "▶";
+        }
+
+        function togglePlayState() {
+            if (isPlaying) {
+                pauseAudio();
+            } else {
+                playAudio();
+            }
+        }
+
+        function nextSong() {
+            let nextIndex = currentTrackIndex + 1;
+            if (nextIndex >= playlistData.length) nextIndex = 0;
+            loadSong(nextIndex);
+            if (isPlaying) playAudio();
+        }
+
+        function prevSong() {
+            let prevIndex = currentTrackIndex - 1;
+            if (prevIndex < 0) prevIndex = playlistData.length - 1;
+            loadSong(prevIndex);
+            if (isPlaying) playAudio();
+        }
+
+        function handleTimeUpdate() {
+            if (!audioObject || isNaN(audioObject.duration)) return;
+
+            const currentTime = audioObject.currentTime;
+            const duration = audioObject.duration;
+
+            let mins = Math.floor(currentTime / 60);
+            let secs = Math.floor(currentTime % 60);
+            document.getElementById('current-time').innerText =
+                `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+
+            let percentage = (currentTime / duration) * 100;
+            document.getElementById('progress-fill').style.width = percentage + "%";
+            document.getElementById('progress-dot').style.left = percentage + "%";
+        }
+
+        function selectSong(index) {
+            loadSong(index);
+            playAudio();
+        }
+
+        function playAudio() {
+            audioObject.play().then(() => {
+                isPlaying = true;
+                document.getElementById('main-play-btn').innerText = "⏸";
+            }).catch(error => {
+                console.log("El archivo de audio no se encontró o requiere interacción previa:", error);
+            });
+        }
+
+        function pauseAudio() {
+            audioObject.pause();
+            isPlaying = false;
+            document.getElementById('main-play-btn').innerText = "▶";
+        }
+
+        function togglePlayState() {
+            if (isPlaying) {
+                pauseAudio();
+            } else {
+                playAudio();
+            }
+        }
+
+        function nextSong() {
+            let nextIndex = currentTrackIndex + 1;
+            if (nextIndex >= playlistData.length) nextIndex = 0;
+            loadSong(nextIndex);
+            if (isPlaying) playAudio();
+        }
+
+        function prevSong() {
+            let prevIndex = currentTrackIndex - 1;
+            if (prevIndex < 0) prevIndex = playlistData.length - 1;
+            loadSong(prevIndex);
+            if (isPlaying) playAudio();
+        }
+
+        // Maneja el progreso real del archivo MP3
+        function handleTimeUpdate() {
+            if (!audioObject || isNaN(audioObject.duration)) return;
+
+            const currentTime = audioObject.currentTime;
+            const duration = audioObject.duration;
+
+            // Formatear tiempo transcurrido (MM:SS)
+            let mins = Math.floor(currentTime / 60);
+            let secs = Math.floor(currentTime % 60);
+            document.getElementById('current-time').innerText =
+                `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+
+            // Actualizar la barra de progreso y el indicador flotante
+            let percentage = (currentTime / duration) * 100;
+            document.getElementById('progress-fill').style.width = percentage + "%";
+            document.getElementById('progress-dot').style.left = percentage + "%";
+        }
+
+
+        /* ================= CORRECCIÓN 7: LÓGICA DE CARRUSEL CON REALCE CENTRAL ================= */
+        let currentCenterIndex = 0; // Empieza apuntando al primer personaje (Odiseo)
+        const carouselCards = document.querySelectorAll('.card');
+        const track = document.getElementById('carousel-track');
+
+        // Ejecutar cálculo inicial al cargar la página web
+        updateCarouselPosition();
+
+        function moveCarousel(direction) {
+            currentCenterIndex += direction;
+
+            // Límites circulares para que de la vuelta infinitamente
+            if (currentCenterIndex >= carouselCards.length) {
+                currentCenterIndex = 0;
+            } else if (currentCenterIndex < 0) {
+                currentCenterIndex = carouselCards.length - 1;
+            }
+
+            updateCarouselPosition();
+        }
+
+        function updateCarouselPosition() {
+            carouselCards.forEach((card, index) => {
+                // Quitar el realce de todas las tarjetas antes de reasignar
+                card.classList.remove('center-active');
+
+                if (index === currentCenterIndex) {
+                    card.classList.add('center-active');
+                }
+            });
+
+            // Medidas dinámicas de las tarjetas y sus márgenes configurados en el CSS
+            const cardWidth = 300;
+            const cardMargin = 15;
+            const totalCardSpace = cardWidth + (cardMargin * 2); // 330px en total ocupado por cada elemento
+
+            // Encontrar el punto medio del viewport contenedor para posicionar la tarjeta activa justo en el centro exacto
+            const viewportWidth = document.querySelector('.carousel-viewport').offsetWidth;
+            const centerOffset = (viewportWidth / 2) - (totalCardSpace / 2);
+
+            // Calcular cuánto debe desplazarse el riel entero (track) hacia la izquierda
+            const amountToMove = -(currentCenterIndex * totalCardSpace) + centerOffset;
+
+            track.style.transform = `translateX(${amountToMove}px)`;
+        }
+
+        // Escuchar el cambio de tamaño de pantalla del navegador para re-ajustar el centrado automáticamente
+        window.addEventListener('resize', updateCarouselPosition);
+        /* ================= ACORDEÓN LÓGICA ================= */
+        function toggleAccordion(button) {
+            const content = button.nextElementSibling;
+            const span = button.querySelector('span');
+
+            if (content.style.maxHeight && content.style.maxHeight !== "0px") {
+                content.style.maxHeight = "0px";
+                span.innerText = "+";
+            } else {
+                document.querySelectorAll('.accordion-content').forEach(c => c.style.maxHeight = "0px");
+                document.querySelectorAll('.accordion-header span').forEach(s => s.innerText = "+");
+
+                content.style.maxHeight = content.scrollHeight + "px";
+                span.innerText = "-";
+            }
+        }
+
+        /* ================= VALIDACIÓN FORMULARIO LÓGICA ================= */
+        function validateForm(event) {
+            event.preventDefault();
+
+            const fields = ['nombre', 'apellido', 'username', 'edad'];
+            let formValid = true;
+
+            fields.forEach(field => {
+                const input = document.getElementById(field);
+                const errMsg = document.getElementById('err-' + field);
+
+                if (input.value.trim() === "") {
+                    errMsg.innerText = "Se debe llenar este campo";
+                    errMsg.style.display = "block";
+                    formValid = false;
+                } else {
+                    errMsg.style.display = "none";
+                }
+            });
+
+            const edadInput = document.getElementById('edad').value;
+            if (edadInput !== "" && parseInt(edadInput) < 16) {
+                document.getElementById('block-screen').style.display = 'flex';
+                formValid = false;
+                return;
+            }
+
+            if (formValid) {
+                alert("Registro exitoso");
+                document.getElementById('epicForm').reset();
+            }
+        }
+    </script>
+</body>
+
+</html>
